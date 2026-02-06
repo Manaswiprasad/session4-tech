@@ -1,0 +1,13 @@
+Repository (Repo): A project folder tracked by Git.
+
+Commit: A snapshot of changes in your repo.
+
+Branch: A parallel version of your repo to work on features without affecting the main code.
+
+Merge: Combining changes from one branch into another.
+
+Clone: Copying a repo from GitHub to your local machine.
+
+Push/Pull: Sending changes to GitHub (push) or getting updates from GitHub (pull).
+
+Remote: The online version of your repo (e.g., GitHub).
